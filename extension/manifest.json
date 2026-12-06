@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Elon Remover",
+  "version": "1.0",
+  "description": "Removes Elon Musk posts from your X timeline.",
+  "content_scripts": [
+    {
+      "matches": ["https://twitter.com/*", "https://x.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
